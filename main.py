@@ -13,6 +13,7 @@ CONFESSION = (
 
 
 def main() -> None:
+    # One line only: the confession lands harder without a footnote.
     out = Path("/output/entry.txt")
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(CONFESSION, encoding="utf-8")
