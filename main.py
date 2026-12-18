@@ -1,8 +1,23 @@
-"""Write the one-line entry to the required text path."""
+"""The router finally confesses.
+
+Writes the single entry line to /output/entry.txt, exactly as the
+bounty asks: one sentence, deadpan, no trailing explanation.
+"""
 
 from pathlib import Path
 
-line = "I don't crash at the worst moment — I wait until the movie reveals the killer, then take my one unpaid break."
-output = Path("/output/entry.txt")
-output.parent.mkdir(parents=True, exist_ok=True)
-output.write_text(line, encoding="utf-8")
+CONFESSION = (
+    "I don't crash at the worst moment — I wait until the movie "
+    "reveals the killer, then take my one unpaid break."
+)
+
+
+def main() -> None:
+    out = Path("/output/entry.txt")
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(CONFESSION, encoding="utf-8")
+    print(CONFESSION)
+
+
+if __name__ == "__main__":
+    main()
