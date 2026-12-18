@@ -7,8 +7,8 @@ bounty asks: one sentence, deadpan, no trailing explanation.
 from pathlib import Path
 
 CONFESSION = (
-    "I don't crash at the worst moment — I wait until the movie "
-    "reveals the killer, then take my one unpaid break."
+    "I slow your video calls down just enough that your boss "
+    "thinks you're a very serious painting."
 )
 
 
